@@ -4,9 +4,18 @@
   "description": "Custom browser shell with address bar and start page",
   "main": "main.js",
   "scripts": {
-    "start": "electron ."
+    "start": "electron .",
+    "dist": "electron-builder"
   },
   "devDependencies": {
-    "electron": "^39.0.0"
+    "electron": "^39.0.0",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.kumar.googlebrowser",
+    "productName": "Google Browser",
+    "linux": {
+      "target": ["AppImage"]
+    }
   }
 }
