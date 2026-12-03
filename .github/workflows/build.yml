@@ -15,10 +15,9 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: npm
 
       - name: Install dependencies
-        run: npm ci
+        run: npm install
 
       - name: Build browser package
         run: npx electron-builder --linux --publish never
@@ -28,3 +27,4 @@ jobs:
         with:
           name: google-browser-linux
           path: dist/*
+
