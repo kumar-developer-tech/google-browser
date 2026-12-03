@@ -1,0 +1,12 @@
+{
+  "name": "google-browser",
+  "version": "1.0.0",
+  "description": "Custom browser shell with address bar and start page",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^39.0.0"
+  }
+}
